@@ -34,7 +34,9 @@ def create_app(model_path, model_name, adapter_path=None):
     @app.get("/health")
     def health():
         return {"status": "ok", "device": model.torch.cuda.get_device_name(), "model": model_name,
-                "adapter": bool(adapter_path)}
+                "adapter": bool(adapter_path),
+                "cuda_allocated_bytes": model.torch.cuda.memory_allocated(),
+                "cuda_peak_allocated_bytes": model.torch.cuda.max_memory_allocated()}
 
     @app.get("/v1/models")
     def models():
@@ -62,7 +64,9 @@ def create_app(model_path, model_name, adapter_path=None):
             with lock, model.torch.inference_mode():
                 ids = model.model.generate(**data, max_new_tokens=budget, do_sample=False, **options)
             output = ids[0, prompt_count:]
-            reason = "length" if len(output) == budget else "stop"
+            eos = model.model.generation_config.eos_token_id
+            stop_ids = eos if isinstance(eos, list) else [eos]
+            reason = "stop" if len(output) < budget or output[-1].item() in stop_ids else "length"
             return output, reason
 
         def usage(output):

@@ -1,0 +1,68 @@
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+
+  0%|          | 0/60 [00:00<?, ?it/s]
+  2%|▏         | 1/60 [00:02<02:03,  2.09s/it]
+  3%|▎         | 2/60 [00:03<01:33,  1.61s/it]
+  5%|▌         | 3/60 [00:04<01:17,  1.35s/it]
+  7%|▋         | 4/60 [00:05<01:10,  1.26s/it]
+  8%|▊         | 5/60 [00:06<01:06,  1.20s/it]
+
+{'loss': 0.4983, 'grad_norm': 5.601617813110352, 'learning_rate': 0.00032, 'entropy': 1.7304445803165436, 'num_tokens': 12994.0, 'mean_token_accuracy': 0.9089843899011611, 'epoch': 0.13, 'num_input_tokens_seen': 14032, 'train_runtime': 6.6509, 'train_tokens_per_second': 2109.781}
+
+  8%|▊         | 5/60 [00:06<01:06,  1.20s/it]
+ 10%|█         | 6/60 [00:07<01:02,  1.16s/it]
+ 12%|█▏        | 7/60 [00:08<01:00,  1.14s/it]
+ 13%|█▎        | 8/60 [00:10<01:00,  1.16s/it]
+ 15%|█▌        | 9/60 [00:11<01:03,  1.25s/it]
+ 17%|█▋        | 10/60 [00:12<01:02,  1.26s/it]
+
+{'loss': 0.0344, 'grad_norm': 0.10034260153770447, 'learning_rate': 0.00039480238338846673, 'entropy': 2.0726362645626066, 'num_tokens': 25796.0, 'mean_token_accuracy': 0.99348763525486, 'epoch': 0.27, 'num_input_tokens_seen': 27632, 'train_runtime': 12.7558, 'train_tokens_per_second': 2166.236}
+
+ 17%|█▋        | 10/60 [00:12<01:02,  1.26s/it]
+ 18%|█▊        | 11/60 [00:13<01:00,  1.23s/it]
+ 20%|██        | 12/60 [00:15<00:59,  1.25s/it]
+ 22%|██▏       | 13/60 [00:16<00:56,  1.21s/it]
+ 23%|██▎       | 14/60 [00:17<00:55,  1.20s/it]
+ 25%|██▌       | 15/60 [00:18<00:53,  1.18s/it]
+
+{'loss': 0.0195, 'grad_norm': 0.548393726348877, 'learning_rate': 0.0003741492154239555, 'entropy': 1.9616165578365325, 'num_tokens': 38651.0, 'mean_token_accuracy': 0.994239154458046, 'epoch': 0.4, 'num_input_tokens_seen': 41756, 'train_runtime': 18.6513, 'train_tokens_per_second': 2238.77}
+
+ 25%|██▌       | 15/60 [00:18<00:53,  1.18s/it]
+ 27%|██▋       | 16/60 [00:20<00:55,  1.25s/it]
+ 28%|██▊       | 17/60 [00:21<00:54,  1.27s/it]
+ 30%|███       | 18/60 [00:22<00:52,  1.26s/it]
+ 32%|███▏      | 19/60 [00:24<00:54,  1.34s/it]
+ 33%|███▎      | 20/60 [00:25<00:52,  1.31s/it]
+
+{'loss': 0.0078, 'grad_norm': 0.41105225682258606, 'learning_rate': 0.00033938751373105875, 'entropy': 1.9423719644546509, 'num_tokens': 51694.0, 'mean_token_accuracy': 0.9985525220632553, 'epoch': 0.53, 'num_input_tokens_seen': 55896, 'train_runtime': 25.3588, 'train_tokens_per_second': 2204.207}
+
+ 33%|███▎      | 20/60 [00:25<00:52,  1.31s/it]
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+
+ 30%|███       | 3/10 [00:00<00:00, 15.53it/s]
+
+
+
+{'eval_loss': 0.16059589385986328, 'eval_runtime': 0.1889, 'eval_samples_per_second': 105.898, 'eval_steps_per_second': 52.949, 'eval_entropy': 1.9817893743515014, 'eval_num_tokens': 51694.0, 'eval_mean_token_accuracy': 0.961849594116211, 'epoch': 0.53, 'num_input_tokens_seen': 55896}
+
+ 33%|███▎      | 20/60 [00:25<00:52,  1.31s/it]
+
+100%|██████████| 10/10 [00:00<00:00, 15.53it/s]
+
+
+
+{'train_runtime': 28.0679, 'train_samples_per_second': 17.101, 'train_steps_per_second': 2.138, 'train_loss': 0.13999352902173995, 'epoch': 0.53, 'num_input_tokens_seen': 55896}
+
+ 33%|███▎      | 20/60 [00:28<00:52,  1.31s/it]
+ 33%|███▎      | 20/60 [00:28<00:56,  1.40s/it]
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+ 20%|██        | 2/10 [00:00<00:00, 10.59it/s]
+ 40%|████      | 4/10 [00:00<00:00, 10.22it/s]
+ 60%|██████    | 6/10 [00:00<00:00,  8.68it/s]
+ 80%|████████  | 8/10 [00:00<00:00,  9.07it/s]
+ 90%|█████████ | 9/10 [00:00<00:00,  9.14it/s]
+100%|██████████| 10/10 [00:01<00:00,  9.30it/s]

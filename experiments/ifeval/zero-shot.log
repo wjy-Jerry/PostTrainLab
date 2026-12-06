@@ -1,0 +1,22 @@
+{
+  "strict": {
+    "prompt": [
+      5,
+      24
+    ],
+    "instruction": [
+      14,
+      43
+    ]
+  },
+  "loose": {
+    "prompt": [
+      5,
+      24
+    ],
+    "instruction": [
+      14,
+      43
+    ]
+  }
+}

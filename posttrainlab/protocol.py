@@ -1,7 +1,5 @@
 """Validated tool calls and deterministic, case-local execution."""
 import json
-from dataclasses import dataclass
-
 from jsonschema import Draft202012Validator
 
 REFUSALS = ("missing_information", "unsupported")
@@ -65,12 +63,6 @@ def observation(result):
 
 def valid(value, schema):
     return Draft202012Validator(schema).is_valid(value)
-
-
-@dataclass(frozen=True)
-class Turn:
-    action: dict
-    observation: dict | None
 
 
 class Scenario:

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "posttrainlab-local"
 version = "0.1.0rc1"
 description = "Reproducible LLM post-training and deterministic tool execution"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["jsonschema==4.25.1"]
 
 [project.optional-dependencies]

@@ -1,0 +1,67 @@
+INFO:     Started server process [132413]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18190 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46354 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46360 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46364 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46366 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46380 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46382 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46392 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46402 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56904 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56918 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56930 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56946 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56960 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56974 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56990 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56994 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56998 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57006 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39088 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39098 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39110 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39116 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39130 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39132 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39144 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39158 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39172 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39186 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57056 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57070 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57086 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57094 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57098 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57108 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57120 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57136 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57146 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43468 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43476 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43478 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43484 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43498 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43500 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43516 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43526 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43532 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43542 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56250 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56256 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56258 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56268 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56274 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56290 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56302 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56308 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56314 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56330 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54792 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54794 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [132413]

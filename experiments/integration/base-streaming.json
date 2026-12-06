@@ -1,0 +1,173 @@
+{
+  "model": "posttrain-local",
+  "max_tokens": 64,
+  "concurrency": 1,
+  "gpu_idle_used_and_total_mib": [
+    1047,
+    8188
+  ],
+  "trials": [
+    {
+      "prompt": "List six small planets or moons and give one fact about each.",
+      "text": "Sure, here are six small planets or moons and a fact about each:\n\n1. **Jupiter** - The largest planet in our solar system, Jupiter is known for its massive size and its distinctive bands of color on its surface, which are caused by the planet's strong magnetic field.\n\n2. **Saturn**",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 160.5659770011698,
+      "end_to_end_ms": 1469.3630910005595,
+      "output_tokens_per_second": 43.55628666051449,
+      "content_chunks": 50
+    },
+    {
+      "prompt": "Explain why caches are useful in three short paragraphs.",
+      "text": "Caches are useful because they allow for faster access to frequently used data. By storing frequently accessed data in a memory location, the computer can quickly retrieve it without having to search through the entire memory. This can save time and improve performance, especially when dealing with large amounts of data. Additionally, caches can help to reduce",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 64,
+        "total_tokens": 104
+      },
+      "first_text_ms": 138.10645699959423,
+      "end_to_end_ms": 1289.4114720002108,
+      "output_tokens_per_second": 49.63504776386039,
+      "content_chunks": 57
+    },
+    {
+      "prompt": "Write exactly eight numbered lines about storing books in a library.",
+      "text": "1. In a library, books are stored in a variety of ways, depending on the type of collection and the specific needs of the library. For example, a children's section might use a shelf with a variety of book types, while an adult section might use a stack of books on a shelf.\n2. Books",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 64,
+        "total_tokens": 105
+      },
+      "first_text_ms": 140.12619000095583,
+      "end_to_end_ms": 1293.897294000999,
+      "output_tokens_per_second": 49.46296765340526,
+      "content_chunks": 55
+    },
+    {
+      "prompt": "Describe how to test a command-line tool and give five examples.",
+      "text": "Testing a command-line tool is crucial to ensure its functionality and reliability. Here are five examples of how to test a command-line tool:\n\n1. **Basic Functionality Testing**:\n   - **Test the Tool's Basic Operations**: Start by testing the tool's basic operations, such as basic arithmetic operations, file operations,",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 110.33584799952223,
+      "end_to_end_ms": 1702.5842319999356,
+      "output_tokens_per_second": 37.58991701974274,
+      "content_chunks": 49
+    },
+    {
+      "prompt": "List six small planets or moons and give one fact about each.",
+      "text": "Sure, here are six small planets or moons and a fact about each:\n\n1. **Jupiter** - The largest planet in our solar system, Jupiter is known for its massive size and its distinctive bands of color on its surface, which are caused by the planet's strong magnetic field.\n\n2. **Saturn**",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 124.9790319998283,
+      "end_to_end_ms": 1274.5636299987382,
+      "output_tokens_per_second": 50.213263970244746,
+      "content_chunks": 50
+    },
+    {
+      "prompt": "Explain why caches are useful in three short paragraphs.",
+      "text": "Caches are useful because they allow for faster access to frequently used data. By storing frequently accessed data in a memory location, the computer can quickly retrieve it without having to search through the entire memory. This can save time and improve performance, especially when dealing with large amounts of data. Additionally, caches can help to reduce",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 64,
+        "total_tokens": 104
+      },
+      "first_text_ms": 131.32678299916734,
+      "end_to_end_ms": 1392.1151390004525,
+      "output_tokens_per_second": 45.973208829517084,
+      "content_chunks": 57
+    },
+    {
+      "prompt": "Write exactly eight numbered lines about storing books in a library.",
+      "text": "1. In a library, books are stored in a variety of ways, depending on the type of collection and the specific needs of the library. For example, a children's section might use a shelf with a variety of book types, while an adult section might use a stack of books on a shelf.\n2. Books",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 64,
+        "total_tokens": 105
+      },
+      "first_text_ms": 272.7000049999333,
+      "end_to_end_ms": 2858.649868001521,
+      "output_tokens_per_second": 22.388191263431057,
+      "content_chunks": 55
+    },
+    {
+      "prompt": "Describe how to test a command-line tool and give five examples.",
+      "text": "Testing a command-line tool is crucial to ensure its functionality and reliability. Here are five examples of how to test a command-line tool:\n\n1. **Basic Functionality Testing**:\n   - **Test the Tool's Basic Operations**: Start by testing the tool's basic operations, such as basic arithmetic operations, file operations,",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 118.58648300039931,
+      "end_to_end_ms": 1411.2099330013734,
+      "output_tokens_per_second": 45.35115471011761,
+      "content_chunks": 49
+    },
+    {
+      "prompt": "List six small planets or moons and give one fact about each.",
+      "text": "Sure, here are six small planets or moons and a fact about each:\n\n1. **Jupiter** - The largest planet in our solar system, Jupiter is known for its massive size and its distinctive bands of color on its surface, which are caused by the planet's strong magnetic field.\n\n2. **Saturn**",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 127.91066600038903,
+      "end_to_end_ms": 1279.4496080005047,
+      "output_tokens_per_second": 50.02150893618841,
+      "content_chunks": 50
+    },
+    {
+      "prompt": "Explain why caches are useful in three short paragraphs.",
+      "text": "Caches are useful because they allow for faster access to frequently used data. By storing frequently accessed data in a memory location, the computer can quickly retrieve it without having to search through the entire memory. This can save time and improve performance, especially when dealing with large amounts of data. Additionally, caches can help to reduce",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 64,
+        "total_tokens": 104
+      },
+      "first_text_ms": 315.807582999696,
+      "end_to_end_ms": 1430.5899150003825,
+      "output_tokens_per_second": 44.73678957815307,
+      "content_chunks": 57
+    },
+    {
+      "prompt": "Write exactly eight numbered lines about storing books in a library.",
+      "text": "1. In a library, books are stored in a variety of ways, depending on the type of collection and the specific needs of the library. For example, a children's section might use a shelf with a variety of book types, while an adult section might use a stack of books on a shelf.\n2. Books",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 64,
+        "total_tokens": 105
+      },
+      "first_text_ms": 123.34145800014085,
+      "end_to_end_ms": 1207.3251159999927,
+      "output_tokens_per_second": 53.00974787308275,
+      "content_chunks": 55
+    },
+    {
+      "prompt": "Describe how to test a command-line tool and give five examples.",
+      "text": "Testing a command-line tool is crucial to ensure its functionality and reliability. Here are five examples of how to test a command-line tool:\n\n1. **Basic Functionality Testing**:\n   - **Test the Tool's Basic Operations**: Start by testing the tool's basic operations, such as basic arithmetic operations, file operations,",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 98.64861799906066,
+      "end_to_end_ms": 1213.3825049986626,
+      "output_tokens_per_second": 52.745115193556,
+      "content_chunks": 49
+    }
+  ],
+  "medians": {
+    "first_text_ms": 129.619,
+    "end_to_end_ms": 1343.006,
+    "output_tokens_per_second": 47.718,
+    "content_chunks": 52.5
+  }
+}

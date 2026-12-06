@@ -1,0 +1,20 @@
+{
+  "sft": {
+    "archive": "posttrainlab-sft-adapter.zip",
+    "archive_bytes": 32624861,
+    "archive_sha256": "668f5f3f6cf58643be3ba13983f12b9be1e7fd6d1a98593bdc30f0ec23d07b71",
+    "adapter_sha256": "de5da9e8f7278c5e46391a9a09480e954064635b03a96eccb38d7298516a4bb9"
+  },
+  "qlora": {
+    "archive": "posttrainlab-qlora-adapter.zip",
+    "archive_bytes": 32629184,
+    "archive_sha256": "25b673ea1b3577e5ea95107bf79f02d7f9827df47e7980330fb8d86b3765214c",
+    "adapter_sha256": "aef671cccb0d95287657bfa5d902ee191a0fcb451d479e0bb4f922266936c46f"
+  },
+  "dpo": {
+    "archive": "posttrainlab-dpo-adapter.zip",
+    "archive_bytes": 32631200,
+    "archive_sha256": "8cdb020922c0ca2bae6423b7c1dc25988feb626e5676bfadc15a2459fc3ed3a1",
+    "adapter_sha256": "042064ffd641578a11641f058ff03582e2206acb3a2a79aeb05e92f5de49d389"
+  }
+}

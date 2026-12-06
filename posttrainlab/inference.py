@@ -1,4 +1,5 @@
 """Greedy CUDA inference with an optional generated JSON grammar."""
+from functools import cached_property
 from pathlib import Path
 
 
@@ -24,6 +25,12 @@ class Generator:
                    for item in messages]
         return self.tokenizer(prompts, padding=True, return_tensors="pt", add_special_tokens=False).to("cuda")
 
+    @cached_property
+    def grammar_tokenizer(self):
+        from lmformatenforcer.integrations.transformers import build_token_enforcer_tokenizer_data
+
+        return build_token_enforcer_tokenizer_data(self.tokenizer)
+
     def generate(self, messages, max_new_tokens, schema=None):
         data = self.inputs(messages)
         options = {}
@@ -32,7 +39,7 @@ class Generator:
             from lmformatenforcer.integrations.transformers import build_transformers_prefix_allowed_tokens_fn
 
             options["prefix_allowed_tokens_fn"] = build_transformers_prefix_allowed_tokens_fn(
-                self.tokenizer, JsonSchemaParser(schema),
+                self.grammar_tokenizer, JsonSchemaParser(schema),
             )
         with self.torch.inference_mode():
             tokens = self.model.generate(**data, max_new_tokens=max_new_tokens, do_sample=False, **options)

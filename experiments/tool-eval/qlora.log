@@ -1,0 +1,78 @@
+{
+  "method": "qlora",
+  "split": "test",
+  "split_sha256": "bf2a5e920ca4f0449186f4c4fc0cbf13c0e01b2c37ba5191a5c7a6b584953ae4",
+  "base_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "base_dtype": "bfloat16",
+  "max_new_tokens": 64,
+  "batch_size": 8,
+  "adapter_sha256": "aef671cccb0d95287657bfa5d902ee191a0fcb451d479e0bb4f922266936c46f",
+  "json_validity": {
+    "numerator": 40,
+    "denominator": 40
+  },
+  "schema_compliance": {
+    "numerator": 40,
+    "denominator": 40
+  },
+  "first_action_exact_match": {
+    "numerator": 40,
+    "denominator": 40
+  },
+  "tool_selection_accuracy": {
+    "numerator": 24,
+    "denominator": 24
+  },
+  "tool_argument_accuracy": {
+    "numerator": 24,
+    "denominator": 24
+  },
+  "unnecessary_tool_calls": {
+    "numerator": 0,
+    "denominator": 16
+  },
+  "appropriate_refusal": {
+    "numerator": 8,
+    "denominator": 8
+  },
+  "tool_execution_rate": {
+    "numerator": 24,
+    "denominator": 24
+  },
+  "multi_turn_task_success": {
+    "numerator": 16,
+    "denominator": 16
+  },
+  "task_success": {
+    "numerator": 40,
+    "denominator": 40
+  },
+  "generated_turns": 88,
+  "by_kind": {
+    "chain": {
+      "success": 8,
+      "cases": 8
+    },
+    "direct": {
+      "success": 8,
+      "cases": 8
+    },
+    "missing": {
+      "success": 4,
+      "cases": 4
+    },
+    "retry": {
+      "success": 8,
+      "cases": 8
+    },
+    "single": {
+      "success": 8,
+      "cases": 8
+    },
+    "unsupported": {
+      "success": 4,
+      "cases": 4
+    }
+  },
+  "failure_types": {}
+}

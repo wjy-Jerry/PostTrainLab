@@ -1,0 +1,173 @@
+{
+  "model": "posttrain-local",
+  "max_tokens": 64,
+  "concurrency": 1,
+  "gpu_idle_used_and_total_mib": [
+    1127,
+    8188
+  ],
+  "trials": [
+    {
+      "prompt": "List six small planets or moons and give one fact about each.",
+      "text": "Sure! Here are six small planets or moons, along with one fact about each:\n\n1. **Jupiter** - The largest planet in our solar system, known for its massive size and numerous moons. Jupiter has 79 known moons, including Io, Europa, Ganymede, and Callisto.\n\n2.",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 239.55220599964377,
+      "end_to_end_ms": 3169.072408998545,
+      "output_tokens_per_second": 20.19518387092473,
+      "content_chunks": 44
+    },
+    {
+      "prompt": "Explain why caches are useful in three short paragraphs.",
+      "text": "Caches are useful because they allow for faster access to frequently used data. By storing frequently accessed data in a cache, the system can quickly retrieve the data without having to fetch it from the disk, which can significantly improve performance. Caches also help in reducing the load on the disk, which can be beneficial for disk",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 64,
+        "total_tokens": 104
+      },
+      "first_text_ms": 208.6482850008906,
+      "end_to_end_ms": 2985.2092250002897,
+      "output_tokens_per_second": 21.439033305946516,
+      "content_chunks": 57
+    },
+    {
+      "prompt": "Write exactly eight numbered lines about storing books in a library.",
+      "text": "Certainly! Here are eight numbered lines about storing books in a library:\n\n1. **Book Storage System**:\n   - **Books are stored in a dedicated bookshelf**.\n   - **Each bookshelf is equipped with a unique barcode** to identify each book.\n   - **Books are organized by category** (e",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 64,
+        "total_tokens": 105
+      },
+      "first_text_ms": 189.3089549994329,
+      "end_to_end_ms": 3029.697241998292,
+      "output_tokens_per_second": 21.124222946378506,
+      "content_chunks": 50
+    },
+    {
+      "prompt": "Describe how to test a command-line tool and give five examples.",
+      "text": "Testing a command-line tool is a crucial step in ensuring that the tool functions as expected. Here are five examples of how to test a command-line tool:\n\n1. **Basic Usage**: Start the tool and run a simple command. For example, if the tool is a simple \"echo\" command, you can run `",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 160.23848999975598,
+      "end_to_end_ms": 2493.236533999152,
+      "output_tokens_per_second": 25.66944576948902,
+      "content_chunks": 52
+    },
+    {
+      "prompt": "List six small planets or moons and give one fact about each.",
+      "text": "Sure! Here are six small planets or moons, along with one fact about each:\n\n1. **Jupiter** - The largest planet in our solar system, known for its massive size and numerous moons. Jupiter has 79 known moons, including Io, Europa, Ganymede, and Callisto.\n\n2.",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 198.1125760012219,
+      "end_to_end_ms": 2621.4567400002124,
+      "output_tokens_per_second": 24.413906597594593,
+      "content_chunks": 44
+    },
+    {
+      "prompt": "Explain why caches are useful in three short paragraphs.",
+      "text": "Caches are useful because they allow for faster access to frequently used data. By storing frequently accessed data in a cache, the system can quickly retrieve the data without having to fetch it from the disk, which can significantly improve performance. Caches also help in reducing the load on the disk, which can be beneficial for disk",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 64,
+        "total_tokens": 104
+      },
+      "first_text_ms": 190.8299499991699,
+      "end_to_end_ms": 2772.6561589988705,
+      "output_tokens_per_second": 23.082559224764687,
+      "content_chunks": 57
+    },
+    {
+      "prompt": "Write exactly eight numbered lines about storing books in a library.",
+      "text": "Certainly! Here are eight numbered lines about storing books in a library:\n\n1. **Book Storage System**:\n   - **Books are stored in a dedicated bookshelf**.\n   - **Each bookshelf is equipped with a unique barcode** to identify each book.\n   - **Books are organized by category** (e",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 64,
+        "total_tokens": 105
+      },
+      "first_text_ms": 263.9477929988061,
+      "end_to_end_ms": 2611.090558999422,
+      "output_tokens_per_second": 24.510831223151833,
+      "content_chunks": 50
+    },
+    {
+      "prompt": "Describe how to test a command-line tool and give five examples.",
+      "text": "Testing a command-line tool is a crucial step in ensuring that the tool functions as expected. Here are five examples of how to test a command-line tool:\n\n1. **Basic Usage**: Start the tool and run a simple command. For example, if the tool is a simple \"echo\" command, you can run `",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 158.4086919992842,
+      "end_to_end_ms": 2489.4562879999285,
+      "output_tokens_per_second": 25.70842489121136,
+      "content_chunks": 52
+    },
+    {
+      "prompt": "List six small planets or moons and give one fact about each.",
+      "text": "Sure! Here are six small planets or moons, along with one fact about each:\n\n1. **Jupiter** - The largest planet in our solar system, known for its massive size and numerous moons. Jupiter has 79 known moons, including Io, Europa, Ganymede, and Callisto.\n\n2.",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 191.77985999886005,
+      "end_to_end_ms": 2909.041658998831,
+      "output_tokens_per_second": 22.000372460126986,
+      "content_chunks": 44
+    },
+    {
+      "prompt": "Explain why caches are useful in three short paragraphs.",
+      "text": "Caches are useful because they allow for faster access to frequently used data. By storing frequently accessed data in a cache, the system can quickly retrieve the data without having to fetch it from the disk, which can significantly improve performance. Caches also help in reducing the load on the disk, which can be beneficial for disk",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 64,
+        "total_tokens": 104
+      },
+      "first_text_ms": 189.9650510003994,
+      "end_to_end_ms": 2601.709596001456,
+      "output_tokens_per_second": 24.599209726697026,
+      "content_chunks": 57
+    },
+    {
+      "prompt": "Write exactly eight numbered lines about storing books in a library.",
+      "text": "Certainly! Here are eight numbered lines about storing books in a library:\n\n1. **Book Storage System**:\n   - **Books are stored in a dedicated bookshelf**.\n   - **Each bookshelf is equipped with a unique barcode** to identify each book.\n   - **Books are organized by category** (e",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 64,
+        "total_tokens": 105
+      },
+      "first_text_ms": 206.89368099920102,
+      "end_to_end_ms": 2632.0864979988983,
+      "output_tokens_per_second": 24.31531032458751,
+      "content_chunks": 50
+    },
+    {
+      "prompt": "Describe how to test a command-line tool and give five examples.",
+      "text": "Testing a command-line tool is a crucial step in ensuring that the tool functions as expected. Here are five examples of how to test a command-line tool:\n\n1. **Basic Usage**: Start the tool and run a simple command. For example, if the tool is a simple \"echo\" command, you can run `",
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 64,
+        "total_tokens": 106
+      },
+      "first_text_ms": 139.81572600096115,
+      "end_to_end_ms": 2587.2330790007254,
+      "output_tokens_per_second": 24.736851317902484,
+      "content_chunks": 52
+    }
+  ],
+  "medians": {
+    "first_text_ms": 191.305,
+    "end_to_end_ms": 2626.772,
+    "output_tokens_per_second": 24.365,
+    "content_chunks": 51.0
+  }
+}

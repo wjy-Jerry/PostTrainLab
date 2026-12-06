@@ -1,0 +1,65 @@
+{
+  "method": "sft",
+  "protocol": {
+    "repository": "https://github.com/google-research/google-research/tree/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval",
+    "data_sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "selection": "Sort by SHA256 of UTF-8 posttrainlab-ifeval-v1:<key> and take the first 24",
+    "count": 24,
+    "max_new_tokens": 384,
+    "methods": [
+      "zero-shot",
+      "sft",
+      "qlora",
+      "dpo"
+    ],
+    "scoring": "Google Research original strict and loose scorers; prompt-level and instruction-level counts"
+  },
+  "keys": [
+    2887,
+    2169,
+    3112,
+    181,
+    3371,
+    2328,
+    1012,
+    1571,
+    2350,
+    1776,
+    1686,
+    3188,
+    1627,
+    3429,
+    3098,
+    1153,
+    3294,
+    2341,
+    2063,
+    3739,
+    2239,
+    2464,
+    3753,
+    1069
+  ],
+  "scores": {
+    "strict": {
+      "prompt": [
+        8,
+        24
+      ],
+      "instruction": [
+        19,
+        43
+      ]
+    },
+    "loose": {
+      "prompt": [
+        8,
+        24
+      ],
+      "instruction": [
+        20,
+        43
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "cuda_smoke_exit": 0,
+  "artifacts": [
+    {
+      "sha256": "6c84b2232403c6769fa365049c76cd9f189e479dd6e994cd0f89261cfe615ce7",
+      "bytes": 988097824,
+      "filename": "model.safetensors"
+    },
+    {
+      "sha256": "3dd2adaaeaf584913e7b7bd141191aa4d1bc3d2398a5ee4d31d0ca52504a439b",
+      "bytes": 994156352,
+      "filename": "posttrainlab-sft-f16.gguf"
+    },
+    {
+      "sha256": "26aebf9aa877c0eaa309f71e144577ebfcc891519cffe395e0eada3226fe55ce",
+      "bytes": 397807424,
+      "filename": "posttrainlab-sft-q4_k_m.gguf"
+    }
+  ],
+  "converter_commit": "a105b192467c08611c1a00aec4f322bb947275ee"
+}

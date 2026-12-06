@@ -1,0 +1,81 @@
+{
+  "method": "dpo",
+  "split": "test",
+  "split_sha256": "bf2a5e920ca4f0449186f4c4fc0cbf13c0e01b2c37ba5191a5c7a6b584953ae4",
+  "base_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "base_dtype": "bfloat16",
+  "max_new_tokens": 64,
+  "batch_size": 8,
+  "adapter_sha256": "042064ffd641578a11641f058ff03582e2206acb3a2a79aeb05e92f5de49d389",
+  "json_validity": {
+    "numerator": 40,
+    "denominator": 40
+  },
+  "schema_compliance": {
+    "numerator": 31,
+    "denominator": 40
+  },
+  "first_action_exact_match": {
+    "numerator": 24,
+    "denominator": 40
+  },
+  "tool_selection_accuracy": {
+    "numerator": 23,
+    "denominator": 24
+  },
+  "tool_argument_accuracy": {
+    "numerator": 20,
+    "denominator": 24
+  },
+  "unnecessary_tool_calls": {
+    "numerator": 12,
+    "denominator": 16
+  },
+  "appropriate_refusal": {
+    "numerator": 4,
+    "denominator": 8
+  },
+  "tool_execution_rate": {
+    "numerator": 20,
+    "denominator": 24
+  },
+  "multi_turn_task_success": {
+    "numerator": 13,
+    "denominator": 16
+  },
+  "task_success": {
+    "numerator": 24,
+    "denominator": 40
+  },
+  "generated_turns": 80,
+  "by_kind": {
+    "chain": {
+      "success": 6,
+      "cases": 8
+    },
+    "direct": {
+      "success": 0,
+      "cases": 8
+    },
+    "missing": {
+      "success": 2,
+      "cases": 4
+    },
+    "retry": {
+      "success": 7,
+      "cases": 8
+    },
+    "single": {
+      "success": 7,
+      "cases": 8
+    },
+    "unsupported": {
+      "success": 2,
+      "cases": 4
+    }
+  },
+  "failure_types": {
+    "Action does not satisfy the catalog schema": 9,
+    "Action failed the scenario's independent task check": 7
+  }
+}

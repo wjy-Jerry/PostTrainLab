@@ -1,0 +1,396 @@
+
+Extracting prompt in train dataset:   0%|          | 0/732 [00:00<?, ? examples/s]
+Extracting prompt in train dataset: 100%|██████████| 732/732 [00:00<00:00, 8251.89 examples/s]
+
+Applying chat template to train dataset:   0%|          | 0/732 [00:00<?, ? examples/s]
+Applying chat template to train dataset:  30%|██▉       | 218/732 [00:00<00:00, 2150.74 examples/s]
+Applying chat template to train dataset:  61%|██████▏   | 450/732 [00:00<00:00, 2237.69 examples/s]
+Applying chat template to train dataset:  92%|█████████▏| 677/732 [00:00<00:00, 2248.25 examples/s]
+Applying chat template to train dataset: 100%|██████████| 732/732 [00:00<00:00, 2231.74 examples/s]
+
+Tokenizing train dataset:   0%|          | 0/732 [00:00<?, ? examples/s]
+Tokenizing train dataset:  24%|██▍       | 174/732 [00:00<00:00, 1713.88 examples/s]
+Tokenizing train dataset:  58%|█████▊    | 426/732 [00:00<00:00, 1681.29 examples/s]
+Tokenizing train dataset:  92%|█████████▏| 671/732 [00:00<00:00, 1655.64 examples/s]
+Tokenizing train dataset: 100%|██████████| 732/732 [00:00<00:00, 1644.41 examples/s]
+
+Extracting prompt in eval dataset:   0%|          | 0/44 [00:00<?, ? examples/s]
+Extracting prompt in eval dataset: 100%|██████████| 44/44 [00:00<00:00, 6321.92 examples/s]
+
+Applying chat template to eval dataset:   0%|          | 0/44 [00:00<?, ? examples/s]
+Applying chat template to eval dataset: 100%|██████████| 44/44 [00:00<00:00, 2118.12 examples/s]
+
+Tokenizing eval dataset:   0%|          | 0/44 [00:00<?, ? examples/s]
+Tokenizing eval dataset: 100%|██████████| 44/44 [00:00<00:00, 1533.53 examples/s]
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+trainable params: 8,798,208 || all params: 511,629,184 || trainable%: 1.7196
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+
+  0%|          | 0/40 [00:00<?, ?it/s]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+  2%|▎         | 1/40 [00:05<03:26,  5.30s/it]
+
+{'loss': 0.6931, 'grad_norm': 7.833039283752441, 'learning_rate': 0.0, 'rewards/chosen': 0.0, 'rewards/rejected': 0.0, 'rewards/accuracies': 0.0, 'rewards/margins': 0.0, 'logps/chosen': -7.065783500671387, 'logps/rejected': -43.58184051513672, 'logits/chosen': -0.5604617595672607, 'logits/rejected': -0.34611383080482483, 'epoch': 0.01, 'num_input_tokens_seen': 0, 'train_runtime': 5.3223, 'train_tokens_per_second': 0.0}
+
+  2%|▎         | 1/40 [00:05<03:26,  5.30s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+  5%|▌         | 2/40 [00:11<03:43,  5.89s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+  8%|▊         | 3/40 [00:21<04:50,  7.85s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 10%|█         | 4/40 [00:30<04:51,  8.10s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 12%|█▎        | 5/40 [00:33<03:39,  6.28s/it]
+
+{'loss': 0.5897, 'grad_norm': 4.257232666015625, 'learning_rate': 4e-05, 'rewards/chosen': -0.04134233668446541, 'rewards/rejected': -0.2959296405315399, 'rewards/accuracies': 0.71875, 'rewards/margins': 0.2545872926712036, 'logps/chosen': -9.084017753601074, 'logps/rejected': -45.864013671875, 'logits/chosen': -0.6068159341812134, 'logits/rejected': -0.4395640790462494, 'epoch': 0.05, 'num_input_tokens_seen': 0, 'train_runtime': 33.3371, 'train_tokens_per_second': 0.0}
+
+ 12%|█▎        | 5/40 [00:33<03:39,  6.28s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 15%|█▌        | 6/40 [00:40<03:42,  6.56s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 18%|█▊        | 7/40 [00:48<03:51,  7.00s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 20%|██        | 8/40 [01:04<05:13,  9.78s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 22%|██▎       | 9/40 [01:21<06:15, 12.11s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 25%|██▌       | 10/40 [01:30<05:32, 11.10s/it]
+
+{'loss': 0.1725, 'grad_norm': 1.3210371732711792, 'learning_rate': 4.8405871765993433e-05, 'rewards/chosen': -0.11118288338184357, 'rewards/rejected': -2.7940001487731934, 'rewards/accuracies': 1.0, 'rewards/margins': 2.6828174591064453, 'logps/chosen': -8.677851676940918, 'logps/rejected': -74.13307189941406, 'logits/chosen': -0.5367698073387146, 'logits/rejected': -0.46733564138412476, 'epoch': 0.11, 'num_input_tokens_seen': 0, 'train_runtime': 90.1565, 'train_tokens_per_second': 0.0}
+
+ 25%|██▌       | 10/40 [01:30<05:32, 11.10s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 28%|██▊       | 11/40 [01:39<05:04, 10.50s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 30%|███       | 12/40 [01:45<04:13,  9.05s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 32%|███▎      | 13/40 [01:55<04:14,  9.43s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 35%|███▌      | 14/40 [02:11<04:56, 11.40s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 38%|███▊      | 15/40 [02:32<05:56, 14.27s/it]
+
+{'loss': 0.0558, 'grad_norm': 0.12464770674705505, 'learning_rate': 4.227656622467162e-05, 'rewards/chosen': 0.34010085463523865, 'rewards/rejected': -4.841291427612305, 'rewards/accuracies': 1.0, 'rewards/margins': 5.181392192840576, 'logps/chosen': -4.424227237701416, 'logps/rejected': -90.7810287475586, 'logits/chosen': -0.4608744978904724, 'logits/rejected': -0.5684270262718201, 'epoch': 0.16, 'num_input_tokens_seen': 0, 'train_runtime': 152.2065, 'train_tokens_per_second': 0.0}
+
+ 38%|███▊      | 15/40 [02:32<05:56, 14.27s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 40%|████      | 16/40 [02:39<04:53, 12.25s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 42%|████▎     | 17/40 [03:02<05:54, 15.43s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 45%|████▌     | 18/40 [03:09<04:42, 12.82s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 48%|████▊     | 19/40 [03:19<04:09, 11.88s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 50%|█████     | 20/40 [03:27<03:37, 10.87s/it]
+
+{'loss': 0.0652, 'grad_norm': 12.620803833007812, 'learning_rate': 3.272542485937369e-05, 'rewards/chosen': 0.5300945043563843, 'rewards/rejected': -6.2267937660217285, 'rewards/accuracies': 0.9750000238418579, 'rewards/margins': 6.756887912750244, 'logps/chosen': -3.4949913024902344, 'logps/rejected': -106.46390533447266, 'logits/chosen': -0.17834612727165222, 'logits/rejected': -0.4984716475009918, 'epoch': 0.22, 'num_input_tokens_seen': 0, 'train_runtime': 207.5348, 'train_tokens_per_second': 0.0}
+
+ 50%|█████     | 20/40 [03:27<03:37, 10.87s/it]
+
+  0%|          | 0/22 [00:00<?, ?it/s]
+
+  9%|▉         | 2/22 [00:00<00:02,  7.59it/s]
+
+ 14%|█▎        | 3/22 [00:00<00:03,  5.36it/s]
+
+ 18%|█▊        | 4/22 [00:00<00:04,  4.43it/s]
+
+ 23%|██▎       | 5/22 [00:01<00:04,  3.94it/s]
+
+ 27%|██▋       | 6/22 [00:01<00:04,  3.38it/s]
+
+ 32%|███▏      | 7/22 [00:02<00:06,  2.18it/s]
+
+ 36%|███▋      | 8/22 [00:02<00:05,  2.41it/s]
+
+ 41%|████      | 9/22 [00:03<00:06,  1.87it/s]
+
+ 45%|████▌     | 10/22 [00:03<00:05,  2.24it/s]
+
+ 50%|█████     | 11/22 [00:03<00:04,  2.57it/s]
+
+ 55%|█████▍    | 12/22 [00:04<00:03,  2.82it/s]
+
+ 59%|█████▉    | 13/22 [00:04<00:03,  2.81it/s]
+
+ 64%|██████▎   | 14/22 [00:04<00:02,  2.93it/s]
+
+ 68%|██████▊   | 15/22 [00:05<00:02,  3.01it/s]
+
+ 73%|███████▎  | 16/22 [00:05<00:01,  3.05it/s]
+
+ 91%|█████████ | 20/22 [00:05<00:00,  6.31it/s]
+
+ 95%|█████████▌| 21/22 [00:06<00:00,  5.66it/s]
+
+100%|██████████| 22/22 [00:06<00:00,  5.19it/s]
+
+
+
+{'eval_loss': 0.07866846024990082, 'eval_runtime': 6.5392, 'eval_samples_per_second': 6.729, 'eval_steps_per_second': 3.364, 'eval_rewards/chosen': 0.37311819195747375, 'eval_rewards/rejected': -6.6629414558410645, 'eval_rewards/accuracies': 0.9545454382896423, 'eval_rewards/margins': 7.036059856414795, 'eval_logps/chosen': -5.928251266479492, 'eval_logps/rejected': -109.55622100830078, 'eval_logits/chosen': -0.07936538010835648, 'eval_logits/rejected': -0.43135833740234375, 'epoch': 0.22, 'num_input_tokens_seen': 0}
+
+ 50%|█████     | 20/40 [03:34<03:37, 10.87s/it]
+
+100%|██████████| 22/22 [00:06<00:00,  5.19it/s]
+
+                                               Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 52%|█████▎    | 21/40 [03:45<04:09, 13.11s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 55%|█████▌    | 22/40 [03:54<03:34, 11.90s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 57%|█████▊    | 23/40 [04:05<03:14, 11.46s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 60%|██████    | 24/40 [04:08<02:25,  9.09s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 62%|██████▎   | 25/40 [04:21<02:31, 10.13s/it]
+
+{'loss': 0.0154, 'grad_norm': 0.6640201210975647, 'learning_rate': 2.164416835455862e-05, 'rewards/chosen': 0.5137169361114502, 'rewards/rejected': -7.622129917144775, 'rewards/accuracies': 1.0, 'rewards/margins': 8.135847091674805, 'logps/chosen': -3.0765700340270996, 'logps/rejected': -126.57608795166016, 'logits/chosen': 0.18915949761867523, 'logits/rejected': -0.3507615625858307, 'epoch': 0.27, 'num_input_tokens_seen': 0, 'train_runtime': 261.5193, 'train_tokens_per_second': 0.0}
+
+ 62%|██████▎   | 25/40 [04:21<02:31, 10.13s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 65%|██████▌   | 26/40 [04:33<02:30, 10.75s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 68%|██████▊   | 27/40 [04:58<03:16, 15.09s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 70%|███████   | 28/40 [05:19<03:21, 16.81s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 72%|███████▎  | 29/40 [05:33<02:56, 16.05s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 75%|███████▌  | 30/40 [05:48<02:36, 15.61s/it]
+
+{'loss': 0.0344, 'grad_norm': 0.45381033420562744, 'learning_rate': 1.122757546369744e-05, 'rewards/chosen': 0.5494535565376282, 'rewards/rejected': -6.245622634887695, 'rewards/accuracies': 1.0, 'rewards/margins': 6.7950758934021, 'logps/chosen': -1.938158631324768, 'logps/rejected': -104.02153015136719, 'logits/chosen': 0.39058369398117065, 'logits/rejected': -0.1359563171863556, 'epoch': 0.33, 'num_input_tokens_seen': 0, 'train_runtime': 348.5917, 'train_tokens_per_second': 0.0}
+
+ 75%|███████▌  | 30/40 [05:48<02:36, 15.61s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 78%|███████▊  | 31/40 [05:54<01:54, 12.71s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 80%|████████  | 32/40 [06:05<01:38, 12.26s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 82%|████████▎ | 33/40 [06:17<01:24, 12.11s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 85%|████████▌ | 34/40 [06:21<00:57,  9.54s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 88%|████████▊ | 35/40 [06:28<00:43,  8.78s/it]
+
+{'loss': 0.0112, 'grad_norm': 0.16346222162246704, 'learning_rate': 3.5387801599533475e-06, 'rewards/chosen': 0.45957350730895996, 'rewards/rejected': -7.7267937660217285, 'rewards/accuracies': 1.0, 'rewards/margins': 8.186367988586426, 'logps/chosen': -2.846515655517578, 'logps/rejected': -126.1308364868164, 'logits/chosen': 0.497636616230011, 'logits/rejected': -0.2835851311683655, 'epoch': 0.38, 'num_input_tokens_seen': 0, 'train_runtime': 388.0798, 'train_tokens_per_second': 0.0}
+
+ 88%|████████▊ | 35/40 [06:28<00:43,  8.78s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 90%|█████████ | 36/40 [06:38<00:36,  9.17s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 92%|█████████▎| 37/40 [06:51<00:31, 10.49s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 95%|█████████▌| 38/40 [07:10<00:26, 13.01s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+ 98%|█████████▊| 39/40 [07:21<00:12, 12.42s/it]Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+Tried to track the number of tokens seen, however the current model is not configured properly to know what item is the input. To fix this, add a `main_input_name` attribute to the model class you are using.
+
+100%|██████████| 40/40 [07:34<00:00, 12.57s/it]
+
+{'loss': 0.0168, 'grad_norm': 0.45922380685806274, 'learning_rate': 1.006426501190233e-07, 'rewards/chosen': 0.6014708280563354, 'rewards/rejected': -6.901829719543457, 'rewards/accuracies': 1.0, 'rewards/margins': 7.503300666809082, 'logps/chosen': -1.9438121318817139, 'logps/rejected': -112.19140625, 'logits/chosen': 0.44722065329551697, 'logits/rejected': -0.10703811794519424, 'epoch': 0.44, 'num_input_tokens_seen': 0, 'train_runtime': 454.5949, 'train_tokens_per_second': 0.0}
+
+100%|██████████| 40/40 [07:34<00:00, 12.57s/it]
+
+  0%|          | 0/22 [00:00<?, ?it/s]
+
+  9%|▉         | 2/22 [00:00<00:02,  7.01it/s]
+
+ 14%|█▎        | 3/22 [00:00<00:03,  4.94it/s]
+
+ 18%|█▊        | 4/22 [00:00<00:04,  4.11it/s]
+
+ 23%|██▎       | 5/22 [00:01<00:04,  3.72it/s]
+
+ 27%|██▋       | 6/22 [00:01<00:05,  3.02it/s]
+
+ 32%|███▏      | 7/22 [00:02<00:07,  2.07it/s]
+
+ 36%|███▋      | 8/22 [00:02<00:06,  2.29it/s]
+
+ 41%|████      | 9/22 [00:03<00:07,  1.81it/s]
+
+ 45%|████▌     | 10/22 [00:03<00:05,  2.17it/s]
+
+ 50%|█████     | 11/22 [00:04<00:04,  2.52it/s]
+
+ 55%|█████▍    | 12/22 [00:04<00:03,  2.74it/s]
+
+ 59%|█████▉    | 13/22 [00:04<00:03,  2.94it/s]
+
+ 64%|██████▎   | 14/22 [00:04<00:02,  3.06it/s]
+
+ 68%|██████▊   | 15/22 [00:05<00:02,  3.08it/s]
+
+ 73%|███████▎  | 16/22 [00:05<00:01,  3.11it/s]
+
+ 77%|███████▋  | 17/22 [00:05<00:01,  3.18it/s]
+
+ 82%|████████▏ | 18/22 [00:06<00:01,  2.16it/s]
+
+ 86%|████████▋ | 19/22 [00:07<00:01,  2.42it/s]
+
+ 91%|█████████ | 20/22 [00:07<00:01,  1.88it/s]
+
+ 95%|█████████▌| 21/22 [00:08<00:00,  2.24it/s]
+
+100%|██████████| 22/22 [00:08<00:00,  2.57it/s]
+
+
+
+{'eval_loss': 0.026611048728227615, 'eval_runtime': 8.6438, 'eval_samples_per_second': 5.09, 'eval_steps_per_second': 2.545, 'eval_rewards/chosen': 0.41597557067871094, 'eval_rewards/rejected': -7.1718974113464355, 'eval_rewards/accuracies': 1.0, 'eval_rewards/margins': 7.58787202835083, 'eval_logps/chosen': -5.499676704406738, 'eval_logps/rejected': -114.6457748413086, 'eval_logits/chosen': 0.39237773418426514, 'eval_logits/rejected': -0.1380721628665924, 'epoch': 0.44, 'num_input_tokens_seen': 0}
+
+100%|██████████| 40/40 [07:43<00:00, 12.57s/it]
+
+100%|██████████| 22/22 [00:08<00:00,  2.57it/s]
+
+
+
+{'train_runtime': 466.12, 'train_samples_per_second': 0.687, 'train_steps_per_second': 0.086, 'train_loss': 0.12270416738465428, 'epoch': 0.44, 'num_input_tokens_seen': 0}
+
+100%|██████████| 40/40 [07:46<00:00, 12.57s/it]
+100%|██████████| 40/40 [07:46<00:00, 11.65s/it]
+
+  0%|          | 0/22 [00:00<?, ?it/s]
+  9%|▉         | 2/22 [00:00<00:02,  6.85it/s]
+ 14%|█▎        | 3/22 [00:00<00:03,  4.84it/s]
+ 18%|█▊        | 4/22 [00:00<00:04,  4.08it/s]
+ 23%|██▎       | 5/22 [00:01<00:04,  3.72it/s]
+ 27%|██▋       | 6/22 [00:01<00:04,  3.54it/s]
+ 32%|███▏      | 7/22 [00:02<00:06,  2.23it/s]
+ 36%|███▋      | 8/22 [00:02<00:05,  2.48it/s]
+ 41%|████      | 9/22 [00:03<00:06,  1.90it/s]
+ 45%|████▌     | 10/22 [00:03<00:05,  2.26it/s]
+ 50%|█████     | 11/22 [00:03<00:04,  2.58it/s]
+ 55%|█████▍    | 12/22 [00:04<00:03,  2.82it/s]
+ 59%|█████▉    | 13/22 [00:04<00:03,  2.90it/s]
+ 64%|██████▎   | 14/22 [00:04<00:02,  3.01it/s]
+ 68%|██████▊   | 15/22 [00:05<00:02,  3.05it/s]
+ 73%|███████▎  | 16/22 [00:05<00:01,  3.07it/s]
+ 77%|███████▋  | 17/22 [00:05<00:01,  3.13it/s]
+ 82%|████████▏ | 18/22 [00:06<00:01,  2.12it/s]
+ 86%|████████▋ | 19/22 [00:06<00:01,  2.30it/s]
+ 91%|█████████ | 20/22 [00:07<00:01,  1.82it/s]
+ 95%|█████████▌| 21/22 [00:08<00:00,  2.17it/s]
+100%|██████████| 22/22 [00:08<00:00,  2.33it/s]
+100%|██████████| 22/22 [00:08<00:00,  2.61it/s]

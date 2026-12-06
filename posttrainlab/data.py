@@ -113,6 +113,21 @@ def records():
             for split, families in FAMILIES.items()}
 
 
+def clean(rows):
+    """Trim input text and keep the first copy of an exact conversation."""
+    seen = set()
+    output = []
+    for original in rows:
+        row = {**original, "prompt": original["prompt"].strip()}
+        if not row["prompt"]:
+            raise ValueError(f"Empty prompt: {row['id']}")
+        identity = canonical([row["prompt"], row["tools"], row["turns"]])
+        if identity not in seen:
+            output.append(row)
+            seen.add(identity)
+    return output
+
+
 def normalized(prompt):
     return re.sub(r"\b\d+\b", "#", " ".join(re.findall(r"[\w-]+", prompt.lower())))
 
@@ -164,7 +179,7 @@ def audit(partitions):
 def write_data(directory):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
-    partitions = records()
+    partitions = {split: clean(rows) for split, rows in records().items()}
     report = audit(partitions)
     report["version"] = VERSION
     report["sha256"] = {}

@@ -1,0 +1,90 @@
+{
+  "model": "posttrain-local",
+  "prompt": "Find the pin for warehouse aisle 113, then use that pin to look up and report the bin volume.",
+  "turns": [
+    {
+      "output": "{\"arguments\":{\"aisle\":113},\"tool\":\"inventory_pin\"}",
+      "client": "AgentForge OpenAIAdapter",
+      "action": {
+        "arguments": {
+          "aisle": 113
+        },
+        "tool": "inventory_pin"
+      },
+      "authorization": "allowed",
+      "tool_result": "WA-116"
+    },
+    {
+      "output": "{\"arguments\":{\"pin\":\"WA-116\"},\"tool\":\"bin_volume\"}",
+      "client": "ModelServe Python SDK",
+      "action": {
+        "arguments": {
+          "pin": "WA-116"
+        },
+        "tool": "bin_volume"
+      },
+      "authorization": "allowed",
+      "tool_result": "348"
+    },
+    {
+      "output": "{\"answer\":\"348\"}",
+      "client": "ModelServe Python SDK",
+      "action": {
+        "answer": "348"
+      }
+    }
+  ],
+  "answer": {
+    "answer": "348"
+  },
+  "untrusted_call": "denied",
+  "expected_answer": "348",
+  "success": true,
+  "audit": [
+    {
+      "seq": 1,
+      "run": "posttrainlab-agent-demo",
+      "call": "3a79966d9007501e",
+      "event": "dispatch",
+      "reason": "allow",
+      "elapsed_ms": 0.03443,
+      "tool": "inventory_pin"
+    },
+    {
+      "seq": 2,
+      "run": "posttrainlab-agent-demo",
+      "call": "3a79966d9007501e",
+      "event": "allowed",
+      "reason": "allow",
+      "elapsed_ms": 0.041985,
+      "tool": "inventory_pin"
+    },
+    {
+      "seq": 3,
+      "run": "posttrainlab-agent-demo",
+      "call": "82d2b2ab6c61479b",
+      "event": "dispatch",
+      "reason": "allow",
+      "elapsed_ms": 0.02973,
+      "tool": "bin_volume"
+    },
+    {
+      "seq": 4,
+      "run": "posttrainlab-agent-demo",
+      "call": "82d2b2ab6c61479b",
+      "event": "allowed",
+      "reason": "allow",
+      "elapsed_ms": 0.039879,
+      "tool": "bin_volume"
+    },
+    {
+      "seq": 5,
+      "run": "posttrainlab-agent-demo",
+      "call": "41f54f2f919b8d0e",
+      "event": "denied",
+      "reason": "deny",
+      "elapsed_ms": 0.043797,
+      "tool": "inventory_pin"
+    }
+  ]
+}
