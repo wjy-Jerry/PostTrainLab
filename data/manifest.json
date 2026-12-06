@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "test": 40,
+    "train": 300,
+    "validation": 20
+  },
+  "cross_split_max_trigram_jaccard": {
+    "train/test": 0.0625,
+    "train/validation": 0.0,
+    "validation/test": 0.0
+  },
+  "near_duplicate_threshold": 0.7,
+  "sha256": {
+    "test": "bf2a5e920ca4f0449186f4c4fc0cbf13c0e01b2c37ba5191a5c7a6b584953ae4",
+    "train": "b16dab352230a443fe164ed3fd32b1bae2b681bb643a46876c0159a2bd0bf405",
+    "validation": "7b0fe66721b84d2f28e82ed82b2d4f97e33202944f36ab41d3ec5ee132504587"
+  },
+  "version": "1.0.0",
+  "within_split_repeat_templates": {
+    "test": 0,
+    "train": 216,
+    "validation": 8
+  }
+}

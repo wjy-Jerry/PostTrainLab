@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weight_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "dataset": "1.0.0",
+  "max_new_tokens": 64,
+  "max_turns": 4,
+  "generation": "greedy",
+  "training_selection": "lowest validation loss",
+  "test_policy": "Frozen test, opened for scoring only after adapter training. Compare all predeclared methods with the same generation budget. A malformed or incorrect action ends the case.",
+  "test_methods": ["zero-shot", "few-shot", "constrained", "sft", "qlora", "dpo"],
+  "seed": 17
+}

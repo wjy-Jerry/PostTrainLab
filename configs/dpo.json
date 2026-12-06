@@ -1,0 +1,11 @@
+{
+  "method": "dpo",
+  "seed": 17,
+  "learning_rate": 0.00005,
+  "max_steps": 40,
+  "save_steps": 20,
+  "batch_size": 2,
+  "accumulation": 4,
+  "max_length": 768,
+  "beta": 0.1
+}

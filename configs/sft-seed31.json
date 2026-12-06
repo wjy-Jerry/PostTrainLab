@@ -1,0 +1,11 @@
+{
+  "method": "sft",
+  "seed": 31,
+  "rank": 16,
+  "learning_rate": 0.0004,
+  "max_steps": 60,
+  "save_steps": 20,
+  "batch_size": 2,
+  "accumulation": 4,
+  "max_length": 768
+}
