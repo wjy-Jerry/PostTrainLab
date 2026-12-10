@@ -15,18 +15,18 @@
   "probes": {
     "torch.float32": {
       "output_dtype": "torch.float32",
-      "loss": 0.33358660340309143,
-      "weight_delta_l2": 0.045889340341091156
+      "loss": 0.34663596749305725,
+      "weight_delta_l2": 0.0476851761341095
     },
     "torch.float16": {
       "output_dtype": "torch.float16",
-      "loss": 0.3355294167995453,
-      "weight_delta_l2": 0.04546259716153145
+      "loss": 0.3801145553588867,
+      "weight_delta_l2": 0.04775039106607437
     },
     "torch.bfloat16": {
       "output_dtype": "torch.bfloat16",
-      "loss": 0.31236451864242554,
-      "weight_delta_l2": 0.04285723343491554
+      "loss": 0.3467632234096527,
+      "weight_delta_l2": 0.04792654141783714
     }
   },
   "visible_devices": 1,

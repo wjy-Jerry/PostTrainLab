@@ -1,0 +1,104 @@
+{
+  "stage": "resources",
+  "config": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "weight_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "seed": 17,
+    "preference_limits": {
+      "train": 384,
+      "test": 96,
+      "transfer": 96
+    },
+    "max_preference_tokens": 192,
+    "rm_width": 64,
+    "rm_epochs": 6,
+    "rm_batch": 12,
+    "rm_lr": 0.001,
+    "task_train": 36,
+    "task_test": 36,
+    "rank": 8,
+    "sft_steps": 72,
+    "dpo_steps": 36,
+    "offline_batch": 4,
+    "accumulation": 1,
+    "sft_lr": 0.0005,
+    "dpo_lr": 5e-05,
+    "beta": 0.1,
+    "online_steps": 18,
+    "online_prompts": 2,
+    "group_size": 4,
+    "ppo_samples": 2,
+    "update_epochs": 2,
+    "update_batch": 2,
+    "policy_lr": 5e-05,
+    "value_lr": 0.0005,
+    "ppo_kl": 0.05,
+    "grpo_kl": 0.02,
+    "clip": 0.2,
+    "max_new_tokens": 32,
+    "checkpointing": false
+  },
+  "model_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+  "tokenizer_sha256": {
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+  },
+  "environment": {
+    "python": "3.10.21",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "versions": {
+      "torch": "2.1.2+cu121",
+      "transformers": "4.49.0",
+      "peft": "0.15.2",
+      "accelerate": "1.15.0",
+      "deepspeed": "0.17.6"
+    },
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8585216000,
+    "cuda_build": "12.1"
+  },
+  "task_sha256": {
+    "train": "172a32ea4212d26ce3c06e873db8cd85a9fbe0ca18a1f672a1398ab2f9875fab",
+    "test": "815df901a10f6ec443b111de97272430c640a84232d11f626b4420047e4faa15"
+  },
+  "cuda_peak_allocated_bytes": 1345378816,
+  "cuda_peak_reserved_bytes": 1600126976,
+  "elapsed_seconds": 43.51889124899981,
+  "backend": "zero3-offload",
+  "world_size": 1,
+  "timed_seconds": 18.125669736999953,
+  "unpadded_input_tokens": 3603,
+  "tokens_per_second": 198.77886181745833,
+  "optimizer_steps": 8,
+  "accumulation": 2,
+  "checkpointing": true,
+  "parameter_delta_l2": 2.0434491634368896,
+  "process_peak_rss_kib": 2047804,
+  "deepspeed_config": {
+    "train_micro_batch_size_per_gpu": 4,
+    "gradient_accumulation_steps": 2,
+    "gradient_clipping": 1.0,
+    "bf16": {
+      "enabled": true
+    },
+    "zero_optimization": {
+      "stage": 3,
+      "stage3_param_persistence_threshold": 0,
+      "stage3_gather_16bit_weights_on_model_save": true,
+      "offload_optimizer": {
+        "device": "cpu",
+        "pin_memory": false
+      },
+      "offload_param": {
+        "device": "cpu",
+        "pin_memory": false
+      }
+    },
+    "zero_allow_untested_optimizer": true,
+    "zero_force_ds_cpu_optimizer": false,
+    "steps_per_print": 100000
+  },
+  "deepspeed_runtime_detection_sha256": "c4f7f25002352441f6d094233cc9ff51f64a723b37e588c20769f19c0cb7e191"
+}

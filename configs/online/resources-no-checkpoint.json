@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "resource_checkpointing": false
+}

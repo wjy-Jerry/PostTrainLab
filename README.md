@@ -28,6 +28,19 @@ flowchart LR
     GRPO --> E
 ```
 
+| Policy, seed 17 | Independent verifier tasks | Mean helpfulness reward |
+| --- | ---: | ---: |
+| SmolLM2-135M base | 3/36 | -0.220 |
+| SFT | 1/36 | -0.550 |
+| DPO | 1/36 | -0.395 |
+| PPO | 5/36 | -0.303 |
+| GRPO | 1/36 | -0.248 |
+
+The reward head ranked 66 of 96 held-out helpfulness pairs correctly and
+42 of 96 harmlessness pairs. PPO's four extra verifier successes came from
+JSON extraction. The two-candidate GRPO ablation passed 5/36, including
+four tool-action cases. These controlled tasks probe transfer on a small model.
+
 The online runs share a pinned SmolLM2-135M backbone, a frozen task protocol and
 paired evaluation. Read the [experiment report](docs/online-report.md) for measured
 results, uncertainty, ablations and failure cases. Use the

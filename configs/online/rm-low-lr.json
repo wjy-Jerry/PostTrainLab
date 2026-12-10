@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "rm_lr": 0.0003
+}

@@ -1,0 +1,81 @@
+{
+  "stage": "resources",
+  "config": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "weight_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "seed": 17,
+    "preference_limits": {
+      "train": 384,
+      "test": 96,
+      "transfer": 96
+    },
+    "max_preference_tokens": 192,
+    "rm_width": 64,
+    "rm_epochs": 6,
+    "rm_batch": 12,
+    "rm_lr": 0.001,
+    "task_train": 36,
+    "task_test": 36,
+    "rank": 8,
+    "sft_steps": 72,
+    "dpo_steps": 36,
+    "offline_batch": 4,
+    "accumulation": 1,
+    "sft_lr": 0.0005,
+    "dpo_lr": 5e-05,
+    "beta": 0.1,
+    "online_steps": 18,
+    "online_prompts": 2,
+    "group_size": 4,
+    "ppo_samples": 2,
+    "update_epochs": 2,
+    "update_batch": 2,
+    "policy_lr": 5e-05,
+    "value_lr": 0.0005,
+    "ppo_kl": 0.05,
+    "grpo_kl": 0.02,
+    "clip": 0.2,
+    "max_new_tokens": 32,
+    "checkpointing": false
+  },
+  "model_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+  "tokenizer_sha256": {
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+  },
+  "environment": {
+    "python": "3.10.21",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "versions": {
+      "torch": "2.1.2+cu121",
+      "transformers": "4.49.0",
+      "peft": "0.15.2",
+      "accelerate": "1.15.0",
+      "deepspeed": null
+    },
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8585216000,
+    "cuda_build": "12.1"
+  },
+  "task_sha256": {
+    "train": "172a32ea4212d26ce3c06e873db8cd85a9fbe0ca18a1f672a1398ab2f9875fab",
+    "test": "815df901a10f6ec443b111de97272430c640a84232d11f626b4420047e4faa15"
+  },
+  "cuda_peak_allocated_bytes": 379009536,
+  "cuda_peak_reserved_bytes": 452984832,
+  "elapsed_seconds": 13.585006578000048,
+  "backend": "accelerate",
+  "world_size": 1,
+  "timed_seconds": 4.0829703190001965,
+  "unpadded_input_tokens": 3603,
+  "tokens_per_second": 882.4457976668007,
+  "optimizer_steps": 8,
+  "accumulation": 2,
+  "checkpointing": true,
+  "parameter_delta_l2": 2.0411062240600586,
+  "process_peak_rss_kib": 1425592,
+  "deepspeed_config": null,
+  "deepspeed_runtime_detection_sha256": null
+}

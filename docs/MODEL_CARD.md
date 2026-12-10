@@ -1,4 +1,6 @@
 ---
+
+[v0.2.0-rc.1 SmolLM2 and reward model card](online-cards.md#model)
 license: apache-2.0
 base_model: Qwen/Qwen2.5-0.5B-Instruct
 library_name: peft

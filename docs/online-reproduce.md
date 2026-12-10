@@ -74,6 +74,10 @@ for arm in torch accelerate zero2 zero2-offload zero3 zero3-offload; do
 done
 ```
 
+For the matched activation checkpointing ablation, repeat the eager PyTorch
+benchmark with `--config configs/online/resources-no-checkpoint.json` and a
+fresh output path.
+
 The measured DeepSpeed compatibility path uses 0.17.6. The WSL host had the
 NVIDIA driver and PyTorch CUDA runtime. Its optional extension probe required a
 toolkit that was unavailable. In a dedicated environment, the following applies the
@@ -83,6 +87,7 @@ and optimizer code intact. The benchmark uses PyTorch AdamW, including for CPU
 optimizer offload.
 
 ```bash
+python -m pip install wheel hjson==3.1.0 py-cpuinfo==9.0.0 "pydantic>=2"
 CUDA_VISIBLE_DEVICES="" DS_ACCELERATOR=cpu DS_BUILD_OPS=0   python -m pip install --no-build-isolation deepspeed==0.17.6
 python -m scripts.patch_deepspeed_runtime
 ```
