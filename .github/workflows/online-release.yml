@@ -1,0 +1,25 @@
+name: Publish PostTrainLab prerelease
+on:
+  push:
+    tags:
+      - 'v0.2.0-rc.1'
+permissions:
+  contents: write
+jobs:
+  github-prerelease:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install '.[test]'
+      - run: python -m pytest -q
+      - run: python -m scripts.package_online_release /tmp/posttrainlab-release
+      - name: Publish verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" /tmp/posttrainlab-release/*.zip /tmp/posttrainlab-release/SHA256SUMS.txt \
+            --verify-tag --prerelease --title "PostTrainLab $TAG" --notes-file docs/online-release-notes.md

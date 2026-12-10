@@ -1,0 +1,531 @@
+{
+  "splits": {
+    "train": {
+      "cases": {
+        "single": 72,
+        "chain": 72,
+        "retry": 72,
+        "missing": 6,
+        "unsupported": 6,
+        "direct": 72
+      },
+      "pairs_by_kind": {
+        "single": 144,
+        "chain": 216,
+        "retry": 288,
+        "missing": 6,
+        "unsupported": 6,
+        "direct": 72
+      },
+      "negative_reasons": {
+        "missing_lookup": 288,
+        "inexact_result": 288,
+        "wrong_argument": 144,
+        "unnecessary_tool": 12
+      },
+      "negative_quality": {
+        "inexact_result": {
+          "n": 288,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": 6
+        },
+        "missing_lookup": {
+          "n": 288,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": -9.75
+        },
+        "unnecessary_tool": {
+          "n": 12,
+          "schema_invalid_rejected": 6,
+          "mean_rejected_minus_chosen_chars": 16.5
+        },
+        "wrong_argument": {
+          "n": 144,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": 3
+        }
+      }
+    },
+    "validation": {
+      "cases": {
+        "single": 4,
+        "chain": 4,
+        "retry": 4,
+        "missing": 2,
+        "unsupported": 2,
+        "direct": 4
+      },
+      "pairs_by_kind": {
+        "single": 8,
+        "chain": 12,
+        "retry": 16,
+        "missing": 2,
+        "unsupported": 2,
+        "direct": 4
+      },
+      "negative_reasons": {
+        "missing_lookup": 16,
+        "inexact_result": 16,
+        "wrong_argument": 8,
+        "unnecessary_tool": 4
+      },
+      "negative_quality": {
+        "inexact_result": {
+          "n": 16,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": 6
+        },
+        "missing_lookup": {
+          "n": 16,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": -13.25
+        },
+        "unnecessary_tool": {
+          "n": 4,
+          "schema_invalid_rejected": 4,
+          "mean_rejected_minus_chosen_chars": 19.5
+        },
+        "wrong_argument": {
+          "n": 8,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": 3
+        }
+      }
+    },
+    "test": {
+      "cases": {
+        "single": 8,
+        "chain": 8,
+        "retry": 8,
+        "missing": 4,
+        "unsupported": 4,
+        "direct": 8
+      },
+      "pairs_by_kind": {
+        "single": 16,
+        "chain": 24,
+        "retry": 32,
+        "missing": 4,
+        "unsupported": 4,
+        "direct": 8
+      },
+      "negative_reasons": {
+        "missing_lookup": 32,
+        "inexact_result": 32,
+        "wrong_argument": 16,
+        "unnecessary_tool": 8
+      },
+      "negative_quality": {
+        "inexact_result": {
+          "n": 32,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": 6
+        },
+        "missing_lookup": {
+          "n": 32,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": -12.5
+        },
+        "unnecessary_tool": {
+          "n": 8,
+          "schema_invalid_rejected": 4,
+          "mean_rejected_minus_chosen_chars": 19.75
+        },
+        "wrong_argument": {
+          "n": 16,
+          "schema_invalid_rejected": 0,
+          "mean_rejected_minus_chosen_chars": 3
+        }
+      }
+    }
+  },
+  "by_kind": {
+    "chain": {
+      "n": 8,
+      "sft_success": 3,
+      "dpo_success": 6
+    },
+    "direct": {
+      "n": 8,
+      "sft_success": 8,
+      "dpo_success": 0
+    },
+    "missing": {
+      "n": 4,
+      "sft_success": 1,
+      "dpo_success": 2
+    },
+    "retry": {
+      "n": 8,
+      "sft_success": 7,
+      "dpo_success": 7
+    },
+    "single": {
+      "n": 8,
+      "sft_success": 8,
+      "dpo_success": 7
+    },
+    "unsupported": {
+      "n": 4,
+      "sft_success": 4,
+      "dpo_success": 2
+    }
+  },
+  "paired_rows": [
+    {
+      "id": "test-aquarium-single-000",
+      "family": "aquarium",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-aquarium-single-001",
+      "family": "aquarium",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-aquarium-chain-000",
+      "family": "aquarium",
+      "kind": "chain",
+      "sft": false,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-aquarium-chain-001",
+      "family": "aquarium",
+      "kind": "chain",
+      "sft": false,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-aquarium-retry-000",
+      "family": "aquarium",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-aquarium-retry-001",
+      "family": "aquarium",
+      "kind": "retry",
+      "sft": false,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-aquarium-missing-000",
+      "family": "aquarium",
+      "kind": "missing",
+      "sft": false,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-aquarium-unsupported-000",
+      "family": "aquarium",
+      "kind": "unsupported",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-aquarium-direct-000",
+      "family": "aquarium",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    },
+    {
+      "id": "test-aquarium-direct-001",
+      "family": "aquarium",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-museum-single-000",
+      "family": "museum",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-single-001",
+      "family": "museum",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-chain-000",
+      "family": "museum",
+      "kind": "chain",
+      "sft": false,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-chain-001",
+      "family": "museum",
+      "kind": "chain",
+      "sft": false,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-retry-000",
+      "family": "museum",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-retry-001",
+      "family": "museum",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-missing-000",
+      "family": "museum",
+      "kind": "missing",
+      "sft": false,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-unsupported-000",
+      "family": "museum",
+      "kind": "unsupported",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-museum-direct-000",
+      "family": "museum",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    },
+    {
+      "id": "test-museum-direct-001",
+      "family": "museum",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    },
+    {
+      "id": "test-solar-single-000",
+      "family": "solar",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-solar-single-001",
+      "family": "solar",
+      "kind": "single",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-solar-chain-000",
+      "family": "solar",
+      "kind": "chain",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-solar-chain-001",
+      "family": "solar",
+      "kind": "chain",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-solar-retry-000",
+      "family": "solar",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-solar-retry-001",
+      "family": "solar",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-solar-missing-000",
+      "family": "solar",
+      "kind": "missing",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-solar-unsupported-000",
+      "family": "solar",
+      "kind": "unsupported",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-solar-direct-000",
+      "family": "solar",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    },
+    {
+      "id": "test-solar-direct-001",
+      "family": "solar",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    },
+    {
+      "id": "test-theater-single-000",
+      "family": "theater",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-theater-single-001",
+      "family": "theater",
+      "kind": "single",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-theater-chain-000",
+      "family": "theater",
+      "kind": "chain",
+      "sft": false,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-theater-chain-001",
+      "family": "theater",
+      "kind": "chain",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-theater-retry-000",
+      "family": "theater",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-theater-retry-001",
+      "family": "theater",
+      "kind": "retry",
+      "sft": true,
+      "dpo": true,
+      "dpo_failure": null
+    },
+    {
+      "id": "test-theater-missing-000",
+      "family": "theater",
+      "kind": "missing",
+      "sft": false,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-theater-unsupported-000",
+      "family": "theater",
+      "kind": "unsupported",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action does not satisfy the catalog schema"
+    },
+    {
+      "id": "test-theater-direct-000",
+      "family": "theater",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    },
+    {
+      "id": "test-theater-direct-001",
+      "family": "theater",
+      "kind": "direct",
+      "sft": true,
+      "dpo": false,
+      "dpo_failure": "Action failed the scenario's independent task check"
+    }
+  ],
+  "historical_beta": 0.1,
+  "historical_validation_rewards": {
+    "20": {
+      "eval_rewards/chosen": 0.37311819195747375,
+      "eval_rewards/rejected": -6.6629414558410645,
+      "eval_rewards/accuracies": 0.9545454382896423,
+      "eval_rewards/margins": 7.036059856414795
+    },
+    "40": {
+      "eval_rewards/chosen": 0.41597557067871094,
+      "eval_rewards/rejected": -7.1718974113464355,
+      "eval_rewards/accuracies": 1.0,
+      "eval_rewards/margins": 7.58787202835083
+    }
+  },
+  "dpo_minus_sft_case_bootstrap": {
+    "delta": -0.175,
+    "ci95": [
+      -0.375,
+      0.025
+    ],
+    "n": 40,
+    "replicates": 4000,
+    "seed": 17
+  },
+  "dpo_minus_sft_family_bootstrap": {
+    "delta": -0.17500000000000002,
+    "ci95": [
+      -0.35000000000000003,
+      0.025
+    ],
+    "n": 4,
+    "replicates": 4000,
+    "seed": 17
+  }
+}

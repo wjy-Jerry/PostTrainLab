@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "max_new_tokens": 20
+}

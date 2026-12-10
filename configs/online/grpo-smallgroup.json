@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "group_size": 2
+}

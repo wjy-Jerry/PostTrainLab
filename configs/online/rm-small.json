@@ -1,0 +1,8 @@
+{
+  "extends": "smollm135.json",
+  "preference_limits": {
+    "train": 96,
+    "test": 96,
+    "transfer": 96
+  }
+}

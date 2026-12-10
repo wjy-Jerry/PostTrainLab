@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "ppo_kl": 0.2
+}

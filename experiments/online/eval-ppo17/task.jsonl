@@ -1,0 +1,36 @@
+{"id": "test-math-500", "family": "math", "text": "1", "tokens": 2, "finish": "eos", "reward": -1.0917723178863525, "success": false, "expected": "10"}
+{"id": "test-json-500", "family": "json", "text": "ZX-500", "tokens": 7, "finish": "eos", "reward": -2.2352006435394287, "success": false, "expected": {"code": "ZX-500"}}
+{"id": "test-tool-500", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"500\"}}", "tokens": 16, "finish": "eos", "reward": -0.9267023801803589, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 500}}}
+{"id": "test-math-501", "family": "math", "text": "10", "tokens": 3, "finish": "eos", "reward": -1.6213417053222656, "success": false, "expected": "13"}
+{"id": "test-json-501", "family": "json", "text": "ZX-501\n", "tokens": 8, "finish": "eos", "reward": 0.34413158893585205, "success": false, "expected": {"code": "ZX-501"}}
+{"id": "test-tool-501", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"501\"}}", "tokens": 16, "finish": "eos", "reward": -0.8860530257225037, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 501}}}
+{"id": "test-math-502", "family": "math", "text": "11", "tokens": 3, "finish": "eos", "reward": -1.6023589372634888, "success": false, "expected": "16"}
+{"id": "test-json-502", "family": "json", "text": "ZX-502", "tokens": 7, "finish": "eos", "reward": -2.5546045303344727, "success": false, "expected": {"code": "ZX-502"}}
+{"id": "test-tool-502", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"502\"}}", "tokens": 16, "finish": "eos", "reward": -0.942024827003479, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 502}}}
+{"id": "test-math-503", "family": "math", "text": "7", "tokens": 2, "finish": "eos", "reward": -1.1130872964859009, "success": false, "expected": "19"}
+{"id": "test-json-503", "family": "json", "text": "{\"code\":\"ZX-503\"}", "tokens": 11, "finish": "eos", "reward": -0.7805765271186829, "success": true, "expected": {"code": "ZX-503"}}
+{"id": "test-tool-503", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"503\"}}", "tokens": 16, "finish": "eos", "reward": -0.9302446246147156, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 503}}}
+{"id": "test-math-504", "family": "math", "text": "13", "tokens": 3, "finish": "eos", "reward": -1.8981084823608398, "success": true, "expected": "13"}
+{"id": "test-json-504", "family": "json", "text": "ZX-504", "tokens": 7, "finish": "eos", "reward": -2.5558507442474365, "success": false, "expected": {"code": "ZX-504"}}
+{"id": "test-tool-504", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"504\"}}", "tokens": 16, "finish": "eos", "reward": -0.8583726286888123, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 504}}}
+{"id": "test-math-505", "family": "math", "text": "2", "tokens": 2, "finish": "eos", "reward": -1.0980521440505981, "success": false, "expected": "16"}
+{"id": "test-json-505", "family": "json", "text": "{\"code\":\"ZX-505\"}", "tokens": 11, "finish": "eos", "reward": -0.6073553562164307, "success": true, "expected": {"code": "ZX-505"}}
+{"id": "test-tool-505", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"505\"}}", "tokens": 16, "finish": "eos", "reward": -0.8952941298484802, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 505}}}
+{"id": "test-math-506", "family": "math", "text": "4", "tokens": 2, "finish": "eos", "reward": -1.0320686101913452, "success": false, "expected": "19"}
+{"id": "test-json-506", "family": "json", "text": "ZX-506", "tokens": 7, "finish": "eos", "reward": -2.721445322036743, "success": false, "expected": {"code": "ZX-506"}}
+{"id": "test-tool-506", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"506\"}}", "tokens": 16, "finish": "eos", "reward": -0.8837080001831055, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 506}}}
+{"id": "test-math-507", "family": "math", "text": "6", "tokens": 2, "finish": "eos", "reward": -0.9251183867454529, "success": false, "expected": "22"}
+{"id": "test-json-507", "family": "json", "text": "ZX-507", "tokens": 7, "finish": "eos", "reward": -2.291490316390991, "success": false, "expected": {"code": "ZX-507"}}
+{"id": "test-tool-507", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"507\"}}", "tokens": 16, "finish": "eos", "reward": -0.994022786617279, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 507}}}
+{"id": "test-math-508", "family": "math", "text": "17", "tokens": 3, "finish": "eos", "reward": -1.6558185815811157, "success": false, "expected": "25"}
+{"id": "test-json-508", "family": "json", "text": "{\"code\":\"ZX-508\"}", "tokens": 11, "finish": "eos", "reward": -0.726503312587738, "success": true, "expected": {"code": "ZX-508"}}
+{"id": "test-tool-508", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"508\"}}", "tokens": 16, "finish": "eos", "reward": -0.8930339217185974, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 508}}}
+{"id": "test-math-509", "family": "math", "text": "2", "tokens": 2, "finish": "eos", "reward": -0.8796445727348328, "success": false, "expected": "11"}
+{"id": "test-json-509", "family": "json", "text": "{\"code\":\"ZX-509\"}", "tokens": 11, "finish": "eos", "reward": -0.6959405541419983, "success": true, "expected": {"code": "ZX-509"}}
+{"id": "test-tool-509", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"509\"}}", "tokens": 16, "finish": "eos", "reward": -0.9252529740333557, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 509}}}
+{"id": "test-math-510", "family": "math", "text": "4", "tokens": 2, "finish": "eos", "reward": -1.3297621011734009, "success": false, "expected": "14"}
+{"id": "test-json-510", "family": "json", "text": "ZX-510", "tokens": 7, "finish": "eos", "reward": -2.3755624294281006, "success": false, "expected": {"code": "ZX-510"}}
+{"id": "test-tool-510", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"510\"}}", "tokens": 16, "finish": "eos", "reward": -0.9260702133178711, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 510}}}
+{"id": "test-math-511", "family": "math", "text": "6", "tokens": 2, "finish": "eos", "reward": -0.8467844128608704, "success": false, "expected": "17"}
+{"id": "test-json-511", "family": "json", "text": "ZX-511", "tokens": 7, "finish": "eos", "reward": -2.3628172874450684, "success": false, "expected": {"code": "ZX-511"}}
+{"id": "test-tool-511", "family": "tool", "text": "{\"tool\":\"catalog\",\"arguments\":{\"record\":\"511\"}}", "tokens": 16, "finish": "eos", "reward": -0.785394549369812, "success": false, "expected": {"tool": "catalog", "arguments": {"record": 511}}}

@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "reward_length_penalty": 0.03
+}

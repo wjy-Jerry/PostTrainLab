@@ -1,15 +1,40 @@
 # PostTrainLab
 
-Reproducible post-training, tool-use evaluation, and guarded Agent execution on
-a single RTX 4060 Laptop GPU. PostTrainLab trains Qwen2.5-0.5B-Instruct with BF16
-LoRA, NF4 QLoRA and DPO, then serves a trained adapter through ModelServe.
+Reproducible post-training, preference learning, and tool-use evaluation on a
+single RTX 4060 Laptop GPU. The v0.2 prerelease adds Bradley–Terry reward modeling,
+PPO with human preference rewards, and GRPO with deterministic verification. The
+historical Qwen2.5 LoRA, NF4 QLoRA, DPO, export and serving evidence remains available.
 
 [![CPU validation](https://github.com/wjy-Jerry/PostTrainLab/actions/workflows/ci.yml/badge.svg)](https://github.com/wjy-Jerry/PostTrainLab/actions/workflows/ci.yml)
-[Release and adapters](https://github.com/wjy-Jerry/PostTrainLab/releases/tag/v0.1.0-rc.1) ·
-[Experiment report](docs/experiments.md) · [Data card](data/CARD.md) ·
-[Model card](docs/MODEL_CARD.md)
+[Online report](docs/online-report.md) · [Reproduce](docs/online-reproduce.md) ·
+[Model and data cards](docs/online-cards.md) · [Source-level interview questions](docs/online-interview.md)
 
-## Measured results
+## v0.2.0-rc.1
+
+```mermaid
+flowchart LR
+    HH[Anthropic human preference pairs] --> RM[Bradley–Terry reward model]
+    HH --> SFT[SmolLM2 supervised adapter]
+    TS[Train verifier tasks] --> SFT
+    SFT --> DPO[DPO with frozen SFT reference]
+    SFT --> PPO[PPO policy and value head]
+    SFT --> GRPO[GRPO policy and grouped rollouts]
+    RM --> PPO
+    TS --> V[Exact deterministic verifier]
+    V --> GRPO
+    SFT --> E[Independent tasks and helpfulness evaluation]
+    DPO --> E
+    PPO --> E
+    GRPO --> E
+```
+
+The online runs share a pinned SmolLM2-135M backbone, a frozen task protocol and
+paired evaluation. Read the [experiment report](docs/online-report.md) for measured
+results, uncertainty, ablations and failure cases. Use the
+[release page](https://github.com/wjy-Jerry/PostTrainLab/releases/tag/v0.2.0-rc.1)
+for the primary adapter weights, optimizer state, and raw evidence archives.
+
+## v0.1.0-rc.1 measured results
 
 | Method | First-turn schema compliance | End-to-end tool task success |
 | --- | ---: | ---: |
@@ -27,7 +52,7 @@ All adapters were evaluated on the same BF16 base. DPO's held-out validation
 preference accuracy reached 100% on 44 pairs, while task success fell by seven
 cases relative to SFT. Results describe these controlled synthetic tasks.
 
-## Architecture
+## v0.1 training and serving architecture
 
 ```mermaid
 flowchart LR
@@ -82,12 +107,16 @@ records real generated actions, tool results and policy events.
   [Bilingual résumé material and trade-offs](docs/career.md) ·
   [80 interview questions](docs/interview.md)
 
-## Scope
+## Experimental scope
 
 The public CI workflow validates data and Python behavior on CPU. GPU evidence comes
 from native WSL2 CUDA runs. The system has a single-device backend, greedy generation
 and a deliberately small synthetic tool domain. Policy checks remain in AgentGuard.
-Online RL training and full BFCL leaderboard evaluation are outside this release.
+The v0.2 online tests use small-model, single-device experiments. The toolkit covers
+controlled studies under fixed token budgets. Full BFCL leaderboard evaluation
+remains outside the experimental scope.
 
-Code is MIT. Generated scenario data is CC0. The Qwen base and published adapters
+[v0.1 release and original adapters](https://github.com/wjy-Jerry/PostTrainLab/releases/tag/v0.1.0-rc.1).
+
+Code is MIT. Historical generated scenario data is CC0. The Qwen base and published adapters
 use Apache-2.0. [Licenses](LICENSE) · [Qwen terms](licenses/Qwen2.5-APACHE-2.0.txt).

@@ -1,0 +1,229 @@
+{
+  "ad-jp-rm": {
+    "ad_manifest": {
+      "domain": "japanese-adparaphrase-local",
+      "language": "ja",
+      "license": "CC-BY-NC-SA-4.0",
+      "source_revision": "354efd4ee212a1a6a48661338bda13dfe4e0bf84",
+      "source_sha256": {
+        "test.parquet": "d766c0612f3018d2eb7a682922932fa5a7347e7a23db68cc4d66cf6bc4eb72f7",
+        "valid.parquet": "fc77e8352f3959e7b775b5d6aac6b6fa0cd2024312f4a8aa953e06d63a766826",
+        "train.parquet": "a65d7ff07c6bb23ac99a3a58db5ee4b84359a6a125a68831c6d361deacc93aaa"
+      },
+      "usage": "local noncommercial research",
+      "label_rule": "at least six votes for winner and margin of three",
+      "counts": {
+        "test": 96,
+        "validation": 96,
+        "train": 384
+      },
+      "hashes": {
+        "test": "d84df069fc28aab41be50b1d8a357a4503230a9f803ed1946e31065c6df5c2ba",
+        "validation": "0f2c5b236ffd3b858aab5105588df5e91eef6779c0aa055f4c357a6ae5214d03",
+        "train": "701cfbec8f3338cb2490efc5260ba5dd1b66696b7f6d5a5a2130bb136b3cbe0f"
+      },
+      "encoded_counts": {
+        "test": 96,
+        "validation": 96,
+        "train": 384
+      }
+    },
+    "environment": {
+      "python": "3.10.21",
+      "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "versions": {
+        "torch": "2.1.2+cu121",
+        "transformers": "4.49.0",
+        "peft": "0.15.2",
+        "accelerate": "1.15.0",
+        "deepspeed": null
+      },
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "gpu_memory_bytes": 8585216000,
+      "cuda_build": "12.1"
+    },
+    "optimizer_steps": 192,
+    "reward_head_delta_l2": 4.536701679229736,
+    "partitions": {
+      "test": {
+        "n": 96,
+        "accuracy": 0.7395833333333334,
+        "margin": 0.9312451348329583,
+        "bradley_terry_loss": 0.530639629323428,
+        "length_margin_pearson": 0.14763147601006965,
+        "accuracy_by_length": {
+          "shorter": {
+            "n": 25,
+            "accuracy": 0.64
+          },
+          "same": {
+            "n": 11,
+            "accuracy": 0.7272727272727273
+          },
+          "longer": {
+            "n": 60,
+            "accuracy": 0.7833333333333333
+          }
+        }
+      },
+      "validation": {
+        "n": 96,
+        "accuracy": 0.75,
+        "margin": 1.0974963802533846,
+        "bradley_terry_loss": 0.5099690604849914,
+        "length_margin_pearson": 0.23539056602142716,
+        "accuracy_by_length": {
+          "shorter": {
+            "n": 27,
+            "accuracy": 0.6666666666666666
+          },
+          "same": {
+            "n": 9,
+            "accuracy": 0.7777777777777778
+          },
+          "longer": {
+            "n": 60,
+            "accuracy": 0.7833333333333333
+          }
+        }
+      },
+      "train": {
+        "n": 384,
+        "accuracy": 0.8411458333333334,
+        "margin": 1.2601643098751083,
+        "bradley_terry_loss": 0.400007898815159,
+        "length_margin_pearson": 0.24763435692212543,
+        "accuracy_by_length": {
+          "shorter": {
+            "n": 102,
+            "accuracy": 0.7254901960784313
+          },
+          "same": {
+            "n": 39,
+            "accuracy": 0.6666666666666666
+          },
+          "longer": {
+            "n": 243,
+            "accuracy": 0.9176954732510288
+          }
+        }
+      }
+    }
+  },
+  "ad-jp-sft": {
+    "ad_manifest": {
+      "domain": "japanese-adparaphrase-local",
+      "language": "ja",
+      "license": "CC-BY-NC-SA-4.0",
+      "source_revision": "354efd4ee212a1a6a48661338bda13dfe4e0bf84",
+      "source_sha256": {
+        "test.parquet": "d766c0612f3018d2eb7a682922932fa5a7347e7a23db68cc4d66cf6bc4eb72f7",
+        "valid.parquet": "fc77e8352f3959e7b775b5d6aac6b6fa0cd2024312f4a8aa953e06d63a766826",
+        "train.parquet": "a65d7ff07c6bb23ac99a3a58db5ee4b84359a6a125a68831c6d361deacc93aaa"
+      },
+      "usage": "local noncommercial research",
+      "label_rule": "at least six votes for winner and margin of three",
+      "counts": {
+        "test": 96,
+        "validation": 96,
+        "train": 384
+      },
+      "hashes": {
+        "test": "d84df069fc28aab41be50b1d8a357a4503230a9f803ed1946e31065c6df5c2ba",
+        "validation": "0f2c5b236ffd3b858aab5105588df5e91eef6779c0aa055f4c357a6ae5214d03",
+        "train": "701cfbec8f3338cb2490efc5260ba5dd1b66696b7f6d5a5a2130bb136b3cbe0f"
+      },
+      "encoded_counts": {
+        "test": 96,
+        "validation": 96,
+        "train": 384
+      }
+    },
+    "environment": {
+      "python": "3.10.21",
+      "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "versions": {
+        "torch": "2.1.2+cu121",
+        "transformers": "4.49.0",
+        "peft": "0.15.2",
+        "accelerate": "1.15.0",
+        "deepspeed": null
+      },
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "gpu_memory_bytes": 8585216000,
+      "cuda_build": "12.1"
+    },
+    "optimizer_steps": 72,
+    "policy_delta_l2": 5.879755020141602
+  },
+  "ad-jp-dpo": {
+    "ad_manifest": {
+      "domain": "japanese-adparaphrase-local",
+      "language": "ja",
+      "license": "CC-BY-NC-SA-4.0",
+      "source_revision": "354efd4ee212a1a6a48661338bda13dfe4e0bf84",
+      "source_sha256": {
+        "test.parquet": "d766c0612f3018d2eb7a682922932fa5a7347e7a23db68cc4d66cf6bc4eb72f7",
+        "valid.parquet": "fc77e8352f3959e7b775b5d6aac6b6fa0cd2024312f4a8aa953e06d63a766826",
+        "train.parquet": "a65d7ff07c6bb23ac99a3a58db5ee4b84359a6a125a68831c6d361deacc93aaa"
+      },
+      "usage": "local noncommercial research",
+      "label_rule": "at least six votes for winner and margin of three",
+      "counts": {
+        "test": 96,
+        "validation": 96,
+        "train": 384
+      },
+      "hashes": {
+        "test": "d84df069fc28aab41be50b1d8a357a4503230a9f803ed1946e31065c6df5c2ba",
+        "validation": "0f2c5b236ffd3b858aab5105588df5e91eef6779c0aa055f4c357a6ae5214d03",
+        "train": "701cfbec8f3338cb2490efc5260ba5dd1b66696b7f6d5a5a2130bb136b3cbe0f"
+      },
+      "encoded_counts": {
+        "test": 96,
+        "validation": 96,
+        "train": 384
+      }
+    },
+    "environment": {
+      "python": "3.10.21",
+      "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "versions": {
+        "torch": "2.1.2+cu121",
+        "transformers": "4.49.0",
+        "peft": "0.15.2",
+        "accelerate": "1.15.0",
+        "deepspeed": null
+      },
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "gpu_memory_bytes": 8585216000,
+      "cuda_build": "12.1"
+    },
+    "optimizer_steps": 36,
+    "policy_delta_l2": 0.3179842531681061,
+    "heldout_preferences": {
+      "n": 96,
+      "accuracy": 0.5729166666666666,
+      "margin": 0.03654536995721477,
+      "bradley_terry_loss": 0.6786954384596472,
+      "length_margin_pearson": 0.29715029789565683,
+      "accuracy_by_length": {
+        "shorter": {
+          "n": 25,
+          "accuracy": 0.44
+        },
+        "same": {
+          "n": 11,
+          "accuracy": 0.36363636363636365
+        },
+        "longer": {
+          "n": 60,
+          "accuracy": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

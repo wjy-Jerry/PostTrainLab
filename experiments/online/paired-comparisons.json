@@ -1,0 +1,547 @@
+{
+  "eval-base": {
+    "task": {
+      "success": {
+        "delta": 0.05555555555555555,
+        "ci95": [
+          -0.05555555555555555,
+          0.16666666666666666
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": 1.7293011726190646,
+        "ci95": [
+          1.3692409321665764,
+          2.0747227770172887
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 23.02777777777778,
+        "ci95": [
+          20.805555555555557,
+          25.11111111111111
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": [
+        {
+          "id": "test-math-504",
+          "baseline": true,
+          "candidate": false
+        },
+        {
+          "id": "test-tool-504",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-tool-508",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-tool-510",
+          "baseline": false,
+          "candidate": true
+        }
+      ]
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.3302144934423268,
+        "ci95": [
+          -0.08656613136796902,
+          0.7533822695259005
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 9.989583333333334,
+        "ci95": [
+          8.322916666666666,
+          11.697916666666666
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-dpo17": {
+    "task": {
+      "success": {
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": []
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.1552166553058972,
+        "ci95": [
+          -0.10262616661687692,
+          0.4060926167294383
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.09375,
+        "ci95": [
+          -1.125,
+          1.2708333333333333
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-ppo17": {
+    "task": {
+      "success": {
+        "delta": 0.1111111111111111,
+        "ci95": [
+          0.027777777777777776,
+          0.2222222222222222
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": 0.2783352749215232,
+        "ci95": [
+          0.07576331496238708,
+          0.5376269982920753
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.4722222222222222,
+        "ci95": [
+          0.1111111111111111,
+          0.9166666666666666
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": [
+        {
+          "id": "test-json-503",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-505",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-508",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-509",
+          "baseline": false,
+          "candidate": true
+        }
+      ]
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.24746547899364182,
+        "ci95": [
+          -0.03225647933625927,
+          0.5276123160341134
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 4.229166666666667,
+        "ci95": [
+          2.7916666666666665,
+          5.6875
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-ppo-highkl": {
+    "task": {
+      "success": {
+        "delta": 0.1388888888888889,
+        "ci95": [
+          0.027777777777777776,
+          0.25
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": 0.24397446711858115,
+        "ci95": [
+          0.0528786000278261,
+          0.4616670343610976
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.5555555555555556,
+        "ci95": [
+          0.1111111111111111,
+          1
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": [
+        {
+          "id": "test-json-503",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-506",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-507",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-508",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-json-509",
+          "baseline": false,
+          "candidate": true
+        }
+      ]
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.15661078784614801,
+        "ci95": [
+          -0.0665710171063741,
+          0.37603227825214464
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 1.65625,
+        "ci95": [
+          0.3125,
+          3.0208333333333335
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-ppo-length": {
+    "task": {
+      "success": {
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": []
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.24142826561971256,
+        "ci95": [
+          -0.01930041265829156,
+          0.5027242123614997
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.7291666666666666,
+        "ci95": [
+          -0.6145833333333334,
+          2.03125
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-grpo17": {
+    "task": {
+      "success": {
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": -0.002280222045050727,
+        "ci95": [
+          -0.027431706587473553,
+          0.02059104045232137
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.027777777777777776,
+        "ci95": [
+          0,
+          0.08333333333333333
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": []
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.3023828296378876,
+        "ci95": [
+          0.08710996011116852,
+          0.5442167316796258
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": -0.14583333333333334,
+        "ci95": [
+          -1.46875,
+          1.1770833333333333
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-grpo-smallgroup": {
+    "task": {
+      "success": {
+        "delta": 0.1111111111111111,
+        "ci95": [
+          0.027777777777777776,
+          0.2222222222222222
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": -0.043454925219217934,
+        "ci95": [
+          -0.0881580180592007,
+          -0.008678547210163541
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": -0.1111111111111111,
+        "ci95": [
+          -0.2222222222222222,
+          -0.027777777777777776
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": [
+        {
+          "id": "test-tool-500",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-tool-501",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-tool-502",
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "id": "test-tool-508",
+          "baseline": false,
+          "candidate": true
+        }
+      ]
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.045156536041758955,
+        "ci95": [
+          -0.16757942864205688,
+          0.2529480162775144
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.7916666666666666,
+        "ci95": [
+          -0.3229166666666667,
+          1.8854166666666667
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  },
+  "eval-grpo-nokl": {
+    "task": {
+      "success": {
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "reward": {
+        "delta": -0.002280222045050727,
+        "ci95": [
+          -0.027431706587473553,
+          0.02059104045232137
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": 0.027777777777777776,
+        "ci95": [
+          0,
+          0.08333333333333333
+        ],
+        "n": 36,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "changed": []
+    },
+    "helpfulness": {
+      "reward": {
+        "delta": 0.09528061968740076,
+        "ci95": [
+          -0.158570971689187,
+          0.34794203366618603
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      },
+      "tokens": {
+        "delta": -0.3645833333333333,
+        "ci95": [
+          -1.6354166666666667,
+          0.9479166666666666
+        ],
+        "n": 96,
+        "replicates": 4000,
+        "seed": 17
+      }
+    }
+  }
+}

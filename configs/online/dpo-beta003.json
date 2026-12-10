@@ -1,0 +1,4 @@
+{
+  "extends": "smollm135.json",
+  "beta": 0.03
+}
